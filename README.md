@@ -22,6 +22,13 @@ I am Cristian Basto, a Systems and Computer Engineering student at UPTC with int
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ## Currently Exploring:
 ***AI Agents • RAG • n8n • Oracle Cloud Infrastructure***
+
+Oracle Next Education (ONE) + Alura Latam
+
+Rag y Agentes de IA
+
+<img width="300" height="300" alt="badge-rag-agente-ia" src="https://github.com/user-attachments/assets/60cbb5fa-fb91-422e-b590-c51e5a70ed11" />
+
 ---
 
 ## Featured Projects
