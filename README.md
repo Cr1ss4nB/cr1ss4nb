@@ -37,5 +37,6 @@ Rag y Agentes de IA
 - GymTracker PWA
 - Dynamic Quantum Round Robin
 - Pokemon Team Builder PWA
+- Innova Exodus IA
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
