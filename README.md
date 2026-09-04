@@ -29,6 +29,8 @@ Rag y Agentes de IA
 
 <img width="300" height="300" alt="badge-rag-agente-ia" src="https://github.com/user-attachments/assets/60cbb5fa-fb91-422e-b590-c51e5a70ed11" />
 
+<img width="552" height="276" alt="OCI26AICFA" src="https://github.com/user-attachments/assets/fd0fe565-a4fe-46e5-81f2-a47ad8c661e3" />
+
 ---
 
 ## Featured Projects
